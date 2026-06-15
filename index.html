@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birunthadevi S | Software Engineer & Full Stack Developer</title>
+    <meta name="description" content="Professional portfolio of Birunthadevi S. B.Tech Computer Science and Business Systems student, Full Stack Web Developer specialized in Next.js, Node.js, Express, MongoDB, and Cloud Computing. Check out my projects and experience.">
+    <meta name="keywords" content="Birunthadevi S, Birunthadevi, Portfolio, Software Engineer, Full Stack Developer, B.Tech CSBS, Next.js, Node.js, Sri Eshwar College of Engineering">
+    <meta name="author" content="Birunthadevi S">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Professional Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading Portfolio...</div>
+        </div>
+    </div>
+
+    <!-- Interactive Subtle Particle Background -->
+    <div id="bg-canvas-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="logo-link">
+                Birunthadevi S
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Landing Section (Hero) -->
+        <section id="home" class="hero-section">
+            <div class="hero-content grid-2">
+                <div class="hero-text-area reveal-on-scroll">
+                    <div class="badge">Welcome to my Space</div>
+                    <h1 class="hero-title">Birunthadevi S</h1>
+                    <div class="typing-container">
+                        <span>I am a </span><span id="role-typer" class="role-highlight"></span>
+                    </div>
+                    <p class="hero-subtitle">
+                        Developing high-performance full-stack applications with Next.js, Node.js, and cloud integrations. Combining robust software architecture with data-driven system insights for clean, scalable web solutions.
+                    </p>
+                    <div class="cta-group">
+                        <a href="#projects" class="btn btn-primary btn-glow">
+                            <i class="fa-solid fa-code"></i> View Projects
+                        </a>
+                        <a href="assets/resume.pdf" download="Birunthadevi_S_Resume.pdf" class="btn btn-secondary">
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                        <a href="#contact" class="btn btn-tertiary">
+                            <i class="fa-regular fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-area reveal-on-scroll">
+                    <div class="image-wrapper">
+                        <div class="glow-backdrop"></div>
+                        <img src="assets/profile.png" alt="Birunthadevi S Profile" class="profile-img">
+                        <div class="floating-tech-icon icon-react">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+                        <div class="floating-tech-icon icon-node">
+                            <i class="fa-brands fa-node-js"></i>
+                        </div>
+                        <div class="floating-tech-icon icon-python">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-arrow" aria-label="Scroll to About section">
+                <span class="mouse-wheel"></span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Biography</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="about-content grid-2 reveal-on-scroll">
+                    <div class="about-card glass-card">
+                        <h3 class="about-card-title"><i class="fa-solid fa-user-tie text-accent"></i> Professional Profile</h3>
+                        <p class="about-paragraph">
+                            I am a driven and detail-oriented <strong>B.Tech undergraduate in Computer Science and Business Systems (CSBS)</strong> at Sri Eshwar College of Engineering. My academic training blends rigorous computer science principles with critical business methodologies, shaping me into a developer who designs code with broader business value and client usability in mind.
+                        </p>
+                        <p class="about-paragraph">
+                            I have built a strong foundation in modern web development frameworks and cloud platforms. My passion lies in full-stack architecture, building intuitive client-server components, managing secure databases, and continuous learning in emerging technical domains.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <span class="highlight-number">7.67</span>
+                                <span class="highlight-label">Current CGPA (B.Tech)</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-number">100+</span>
+                                <span class="highlight-label">LeetCode Solved</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-number">5+</span>
+                                <span class="highlight-label">Industry Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-details-card glass-card">
+                        <h3 class="about-card-title"><i class="fa-solid fa-graduation-cap text-accent"></i> Core Focus</h3>
+                        <ul class="focus-list">
+                            <li>
+                                <div class="focus-icon"><i class="fa-solid fa-code-merge"></i></div>
+                                <div class="focus-text">
+                                    <strong>Full Stack Web Dev:</strong> Building modular web services using the MERN/Next.js stack, robust database schemas, and state management.
+                                </div>
+                            </li>
+                            <li>
+                                <div class="focus-icon"><i class="fa-solid fa-cubes"></i></div>
+                                <div class="focus-text">
+                                    <strong>Data Structures & Algorithmic Problem Solving:</strong> Regular practice on LeetCode with strong foundations in space and time complexity optimizations.
+                                </div>
+                            </li>
+                            <li>
+                                <div class="focus-icon"><i class="fa-solid fa-cloud"></i></div>
+                                <div class="focus-text">
+                                    <strong>Cloud Computing & DevOps:</strong> Integrating application layers with AWS architectures (EC2, S3, IAM, VPC), Vercel, and Render deployments.
+                                </div>
+                            </li>
+                            <li>
+                                <div class="focus-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                <div class="focus-text">
+                                    <strong>Business & Process Integration:</strong> Aligning system architecture to business logic, process mapping, and functional system flows.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Expertise</span>
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-categories-grid reveal-on-scroll">
+                    
+                    <!-- Programming Languages -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-terminal category-icon"></i>
+                            <h3 class="category-title">Programming Languages</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Java</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Python</span> <span class="skill-level">Beginner</span></li>
+                            <li><span class="skill-name">C++</span> <span class="skill-level">Beginner</span></li>
+                            <li><span class="skill-name">JavaScript (ES6+)</span> <span class="skill-level">Beginner</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-window-restore category-icon"></i>
+                            <h3 class="category-title">Frontend Development</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Next.js (React)</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">HTML5 / CSS3</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">React Components</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Axios & Rest APIs</span> <span class="skill-level">Intermediate</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend & Frameworks -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-gears category-icon"></i>
+                            <h3 class="category-title">Backend & Frameworks</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Node.js</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Express.js</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Flask (Python)</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">NextAuth.js</span> <span class="skill-level">Intermediate</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-database category-icon"></i>
+                            <h3 class="category-title">Databases</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">MongoDB Atlas</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">SQL (MySQL)</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">DynamoDB (AWS)</span> <span class="skill-level">Intermediate</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Cloud & Platforms -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-cloud-arrow-up category-icon"></i>
+                            <h3 class="category-title">Cloud & Services</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">AWS Services (EC2, S3, IAM, VPC)</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Vercel Deployment</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Render Hosting</span> <span class="skill-level">Intermediate</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Concepts -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-toolbox category-icon"></i>
+                            <h3 class="category-title">Tools & Technologies</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Git & GitHub</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">VS Code</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">JWT Security / Auth</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span class="skill-name">Canva (UI/UX Mockups)</span> <span class="skill-level">Intermediate</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- Featured Project: DormSync -->
+                    <div class="project-card featured-project glass-card reveal-on-scroll">
+                        <div class="project-image-container">
+                            <img src="assets/dormsync.png" alt="DormSync Hostel Management Web App" class="project-banner">
+                            <div class="project-image-overlay">
+                                <span class="featured-badge"><i class="fa-solid fa-star"></i> Featured</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-year">2025</span>
+                                <div class="project-tags">
+                                    <span class="tech-badge">Next.js (React)</span>
+                                    <span class="tech-badge">Node.js</span>
+                                    <span class="tech-badge">Express.js</span>
+                                    <span class="tech-badge">MongoDB Atlas</span>
+                                    <span class="tech-badge">JWT Auth</span>
+                                </div>
+                            </div>
+                            <h3 class="project-title">DORMSYNC – Hostel Management System</h3>
+                            <p class="project-description">
+                                A comprehensive full-stack hostel management web application with separate student and admin dashboard portals. Designed to streamline day-to-day operations and improve communication between residents and hostel staff.
+                            </p>
+                            <div class="project-features">
+                                <h4 class="features-title">Key Features:</h4>
+                                <ul>
+                                    <li><i class="fa-solid fa-circle-check"></i> Role-based student and admin modules for personalized experiences.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Real-time complaint registration, categorization, and tracking.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Outing and visitor approval requests management.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Dynamic admin notice boards to broadcast instant hostel notifications.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Full deployment with CORS-compliant frontend-backend integration on Vercel and Render.</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/birunthadS/DormSync" target="_blank" rel="noopener" class="btn btn-secondary">
+                                    <i class="fa-brands fa-github"></i> GitHub Code
+                                </a>
+                                <button class="btn btn-tertiary" onclick="openDetailsModal('dormsync')">
+                                    <i class="fa-solid fa-circle-info"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: VibeMatch -->
+                    <div class="project-card glass-card reveal-on-scroll">
+                        <div class="project-image-container">
+                            <img src="assets/vibematch.png" alt="VibeMatch Social Music Platform" class="project-banner">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-year">2025</span>
+                                <div class="project-tags">
+                                    <span class="tech-badge">Python</span>
+                                    <span class="tech-badge">Flask</span>
+                                    <span class="tech-badge">MongoDB Atlas</span>
+                                    <span class="tech-badge">JavaScript</span>
+                                </div>
+                            </div>
+                            <h3 class="project-title">VIBEMATCH – Social Music Compatibility</h3>
+                            <p class="project-description">
+                                A full-stack music compatibility platform enabling users to connect through shared musical tastes, upload tracks, manage playlists, and match profiles.
+                            </p>
+                            <div class="project-features">
+                                <h4 class="features-title">Key Features:</h4>
+                                <ul>
+                                    <li><i class="fa-solid fa-circle-check"></i> Secure user registration and session management.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Music compatibility algorithm matching users based on songs and playlist selections.</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Track management, play count tracking, and trending list logic.</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/birunthadS/VibeMatch" target="_blank" rel="noopener" class="btn btn-secondary">
+                                    <i class="fa-brands fa-github"></i> GitHub Code
+                                </a>
+                                <button class="btn btn-tertiary" onclick="openDetailsModal('vibematch')">
+                                    <i class="fa-solid fa-circle-info"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Career Path</span>
+                    <h2 class="section-title">Work Experience</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline reveal-on-scroll">
+                    
+                    <!-- Work Entry 1: AlgoTutor -->
+                    <div class="timeline-item">
+                        <div class="timeline-badge"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-header">
+                                <span class="timeline-duration">Jan 2025 (1 Month)</span>
+                                <h3 class="timeline-role">Modern Full Stack Web Development Intern</h3>
+                                <h4 class="timeline-company"><a href="https://algotutor.io" target="_blank" rel="noopener" class="company-link">AlgoTutor</a></h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="timeline-description">
+                                    Participating in hands-on full stack development and learning state-of-the-art workflows for industrial projects.
+                                </p>
+                                <ul class="timeline-achievements">
+                                    <li><i class="fa-solid fa-circle-chevron-right"></i> Co-developed a professional movie blog web application from scratch using <strong>Next.js (App Router)</strong> and dynamic routing configurations.</li>
+                                    <li><i class="fa-solid fa-circle-chevron-right"></i> Integrated multi-role client and administrator authentication mechanisms using <strong>NextAuth.js</strong> with secure callbacks and hooks.</li>
+                                    <li><i class="fa-solid fa-circle-chevron-right"></i> Applied best practices for React components, dividing responsibilities between secure Server Components and client-side Interactive Components to maximize page loading speeds.</li>
+                                    <li><i class="fa-solid fa-circle-chevron-right"></i> Created responsive templates and resolved layout shifts, improving cross-platform alignment for desktop and mobile clients.</li>
+                                </ul>
+                                <div class="timeline-tech-stack">
+                                    <span class="tech-badge-sm">Next.js</span>
+                                    <span class="tech-badge-sm">React</span>
+                                    <span class="tech-badge-sm">NextAuth.js</span>
+                                    <span class="tech-badge-sm">JavaScript</span>
+                                    <span class="tech-badge-sm">REST APIs</span>
+                                    <span class="tech-badge-sm">Tailwind CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Qualifications</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="education-grid reveal-on-scroll">
+                    
+                    <!-- College -->
+                    <div class="education-card glass-card">
+                        <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+                        <span class="edu-duration">2023 – 2027</span>
+                        <h3 class="edu-degree">B.Tech in Computer Science and Business Systems (CSBS)</h3>
+                        <h4 class="edu-institute">Sri Eshwar College of Engineering</h4>
+                        <div class="edu-highlight">
+                            <span class="highlight-pill"><i class="fa-solid fa-award"></i> 7.67 CGPA</span>
+                            <span class="highlight-label">(Cumulative till 5th Semester)</span>
+                        </div>
+                        <p class="edu-details">
+                            Sri Eshwar College of Engineering is a premier engineering institution known for its industry-aligned curricula and modern coding ecosystem. The Computer Science and Business Systems (CSBS) program, designed in collaboration with TCS, focuses on Core Computer Science principles (Algorithms, Databases, Software Engineering), combined with Business Management, Operations, Financial Planning, and analytical capabilities.
+                        </p>
+                    </div>
+
+                    <!-- School HSC -->
+                    <div class="education-card glass-card">
+                        <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                        <span class="edu-duration">2022 – 2023</span>
+                        <h3 class="edu-degree">Higher Secondary Certificate (HSC)</h3>
+                        <h4 class="edu-institute">Ashram Matric Hr. Sec. School</h4>
+                        <div class="edu-highlight">
+                            <span class="highlight-pill"><i class="fa-solid fa-award"></i> 78.00 %</span>
+                        </div>
+                        <p class="edu-details">
+                            Completed senior secondary high school curriculum focusing on Mathematics, Physics, Chemistry, and Computer Science. Maintained top marks in computer science lab operations and programming fundamentals.
+                        </p>
+                    </div>
+
+                    <!-- School SSLC -->
+                    <div class="education-card glass-card">
+                        <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                        <span class="edu-duration">2020 – 2021</span>
+                        <h3 class="edu-degree">Secondary School Leaving Certificate (SSLC)</h3>
+                        <h4 class="edu-institute">Ashram Matric Hr. Sec. School</h4>
+                        <div class="edu-highlight">
+                            <span class="highlight-pill"><i class="fa-solid fa-circle-check"></i> Passed</span>
+                        </div>
+                        <p class="edu-details">
+                            General curriculum completing core studies in Science, Social Studies, Mathematics, and Languages. Obtained a strong foundation for analytical skills.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="certs-grid reveal-on-scroll">
+                    
+                    <!-- Cert 1: IBM Cloud -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper"><i class="fa-solid fa-cloud cert-icon"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">2026</span>
+                            <h3 class="cert-name">Cloud Computing Fundamentals</h3>
+                            <h4 class="cert-issuer">IBM</h4>
+                            <p class="cert-text">Gained insights into infrastructure services (IaaS, PaaS, SaaS), deployment environments, and security profiles inside cloud infrastructure models.</p>
+                            <a href="https://drive.google.com/file/d/1mp6J7rSnRWRaPx2EjDZgo71TafdA90A-/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-link">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2: AlgoZenith -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper"><i class="fa-solid fa-laptop-code cert-icon"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">2025</span>
+                            <h3 class="cert-name">Master Python For Competitive Coding</h3>
+                            <h4 class="cert-issuer">AlgoZenith</h4>
+                            <p class="cert-text">Advanced problem solving, memory structures, bitwise manipulation, complexity analyses, and competitive coding logic using Python.</p>
+                            <a href="https://drive.google.com/file/d/1mcjfNC1Pd3K_SU9NnsdJhxMb35I-8og-/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-link">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3: Coursera Business Analysis -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper"><i class="fa-solid fa-chart-bar cert-icon"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">2025</span>
+                            <h3 class="cert-name">Business Analysis & Process Management</h3>
+                            <h4 class="cert-issuer">Coursera</h4>
+                            <p class="cert-text">Covers corporate operations, system process diagrams, process improvement, performance metrics, and workflow design guidelines.</p>
+                            <a href="https://drive.google.com/file/d/1g2leDTr5DvUkZBU57hVcsFaAVv4KoydH/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-link">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4: Nptel Python -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper"><i class="fa-brands fa-python cert-icon"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">2024</span>
+                            <h3 class="cert-name">The Joy of Computing using Python</h3>
+                            <h4 class="cert-issuer">NPTEL</h4>
+                            <p class="cert-text">In-depth exploration of core Python programming paradigms, library operations, syntax systems, and automation concepts.</p>
+                            <a href="https://drive.google.com/file/d/1rGYh8URzfn3Zauze05p47S_tzg2fyXpK/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-link">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 5: Udemy DSA -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper"><i class="fa-solid fa-code cert-icon"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">2024</span>
+                            <h3 class="cert-name">Mastering Data Structures & Algorithms using C and C++</h3>
+                            <h4 class="cert-issuer">Udemy</h4>
+                            <p class="cert-text">Foundational concepts of arrays, linked lists, stacks, queues, trees, searching, sorting, and space-time optimization techniques.</p>
+                            <a href="https://drive.google.com/file/d/1kNCTTt9fKsccy1P2ppc7ylud3qJQGC71/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-link">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Milestones</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="achievements-grid reveal-on-scroll">
+                    
+                    <!-- Freshathon -->
+                    <div class="achievement-card glass-card">
+                        <div class="ach-badge"><i class="fa-solid fa-trophy"></i></div>
+                        <h3 class="ach-title">2nd Place - Freshathon Project Expo</h3>
+                        <span class="ach-institution">Sri Eshwar College of Engineering</span>
+                        <span class="ach-year">2024</span>
+                        <p class="ach-text">
+                            Secured runner-up position in the college-wide technical showcase. Developed and exhibited a working prototype under strict assessment criteria by industrial representatives.
+                        </p>
+                    </div>
+
+                    <!-- Codefiesta -->
+                    <div class="achievement-card glass-card">
+                        <div class="ach-badge"><i class="fa-solid fa-award"></i></div>
+                        <h3 class="ach-title">5th Place - Codefiesta</h3>
+                        <span class="ach-institution">Sri Eshwar College of Engineering</span>
+                        <span class="ach-year">2024</span>
+                        <p class="ach-text">
+                            Finished in the top five among hundreds of engineering competitors in an intensive programming tournament assessing coding speeds and data structural logic.
+                        </p>
+                    </div>
+
+                    <!-- Leetcode -->
+                    <div class="achievement-card glass-card">
+                        <div class="ach-badge"><i class="fa-solid fa-terminal"></i></div>
+                        <h3 class="ach-title">Solved 100+ LeetCode Challenges</h3>
+                        <span class="ach-institution">Algorithmic Problem Solving</span>
+                        <a href="https://leetcode.com/u/birunthadevi/" target="_blank" rel="noopener" class="btn btn-link ach-link">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> View LeetCode Profile
+                        </a>
+                        <p class="ach-text">
+                            Consistently active problem solver focusing on Arrays, Math, Lists, Strings, and Tree patterns. Strengthening fundamental coding practices.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Attachment</span>
+                    <h2 class="section-title">My Resume</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="resume-content reveal-on-scroll">
+                    <div class="resume-preview-card glass-card">
+                        <div class="resume-card-header">
+                            <div class="pdf-indicator">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                <span>Birunthadevi_S_Resume.pdf</span>
+                            </div>
+                            <a href="assets/resume.pdf" download="Birunthadevi_S_Resume.pdf" class="btn btn-primary">
+                                <i class="fa-solid fa-download"></i> Download Resume
+                            </a>
+                        </div>
+                        <div class="resume-preview-frame">
+                            <!-- Premium Interactive Resume Sheet -->
+                            <div class="resume-sheet">
+                                <div class="resume-sheet-header">
+                                    <h2>Birunthadevi S</h2>
+                                    <p>Phone: +91 9952852946 | Email: birunthasaravanan05@gmail.com</p>
+                                    <p>Portfolio: <a href="https://birunthadS.github.io/portfolio/" target="_blank" style="color: var(--accent); text-decoration: underline;">birunthadS.github.io/portfolio</a></p>
+                                    <p>Coimbatore, Tamil Nadu, India</p>
+                                </div>
+                                <div class="resume-sheet-body">
+                                    <div class="resume-sheet-section">
+                                        <h3>EDUCATION</h3>
+                                        <div class="sheet-entry">
+                                            <strong>Sri Eshwar College of Engineering</strong> - B.Tech (CSBS) | CGPA: 7.67 (till 5th sem)
+                                            <span class="entry-date">2023 – 2027</span>
+                                        </div>
+                                        <div class="sheet-entry">
+                                            <strong>Ashram Matric Hr. Sec. School</strong> - HSC | Percentage: 78%
+                                            <span class="entry-date">2022 – 2023</span>
+                                        </div>
+                                    </div>
+                                    <div class="resume-sheet-section">
+                                        <h3>INTERNSHIPS</h3>
+                                        <div class="sheet-entry">
+                                            <strong>Modern Full Stack Web Development Intern</strong> - AlgoTutor
+                                            <span class="entry-date">Jan 2025 (1 Month)</span>
+                                            <p>Developed movie blog web applications using Next.js with App Router. Implemented client/server components, role-based NextAuth authentication flows.</p>
+                                        </div>
+                                    </div>
+                                    <div class="resume-sheet-section">
+                                        <h3>PROJECTS</h3>
+                                        <div class="sheet-entry">
+                                            <strong>DormSync – Hostel Management System</strong>
+                                            <p>Next.js dashboard modules for complaint tracking, outgoings control, MongoDB data schema, JWT security controls. Deployed on Vercel & Render.</p>
+                                        </div>
+                                        <div class="sheet-entry">
+                                            <strong>VibeMatch – Social Music Compatibility Platform</strong>
+                                            <p>Python/Flask system tracking user playback profiles, song playlists, profile indexing. MongoDB cloud integration.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section padding-section">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid grid-2 reveal-on-scroll">
+                    
+                    <!-- Contact Information Cards -->
+                    <div class="contact-info-column">
+                        <div class="contact-info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-paper-plane"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">Email Me</span>
+                                <a href="mailto:birunthasaravanan05@gmail.com" class="info-value">birunthasaravanan05@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">Call Me</span>
+                                <a href="tel:+919952852946" class="info-value">+91 9952852946</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-details">
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Coimbatore, Tamil Nadu, India</span>
+                            </div>
+                        </div>
+
+                        <div class="social-links-card glass-card">
+                            <span class="info-label">Social Connections</span>
+                            <div class="social-icons-row">
+                                <a href="https://www.linkedin.com/in/biruntha-s-004a062a2/" target="_blank" rel="noopener" class="social-icon-btn linkedin-btn" aria-label="LinkedIn Profile">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://github.com/birunthadS" target="_blank" rel="noopener" class="social-icon-btn github-btn" aria-label="GitHub Profile">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://leetcode.com/u/birunthadevi/" target="_blank" rel="noopener" class="social-icon-btn leetcode-btn" aria-label="LeetCode Profile">
+                                    <i class="fa-solid fa-code"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-card glass-card">
+                        <h3 class="form-title">Send a Message</h3>
+                        <form id="portfolio-contact-form" novalidate>
+                            <!-- Web3Forms Access Key: Replace value with your free key from https://web3forms.com -->
+                            <input type="hidden" name="access_key" value="e898bac0-7396-4788-8575-77b8fd2742f0">
+                            
+                            <div class="form-group">
+                                <label for="form-name">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user input-icon"></i>
+                                    <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <span class="error-message" id="name-error">Please enter your name.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope input-icon"></i>
+                                    <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                                </div>
+                                <span class="error-message" id="email-error">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-bookmark input-icon"></i>
+                                    <input type="text" id="form-subject" name="subject" placeholder="Project Inquiry / Job Placement" required>
+                                </div>
+                                <span class="error-message" id="subject-error">Please enter a subject.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <div class="input-wrapper align-start">
+                                    <i class="fa-regular fa-comment input-icon message-icon"></i>
+                                    <textarea id="form-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <span class="error-message" id="message-error">Please enter a message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full btn-glow">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="#home" class="logo">
+                    Birunthadevi S
+                </a>
+                <p class="footer-motto">Designed with passion and curiosity.</p>
+            </div>
+            <div class="footer-middle">
+                <p>&copy; 2026 Birunthadevi S. All Rights Reserved.</p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/biruntha-s-004a062a2/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/birunthadS" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/u/birunthadevi/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Details Modal (Interactive Detail Views) -->
+    <div id="details-modal" class="modal-overlay">
+        <div class="modal-card glass-card">
+            <button class="modal-close-btn" onclick="closeDetailsModal()" aria-label="Close modal">&times;</button>
+            <div id="modal-content-area"></div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
